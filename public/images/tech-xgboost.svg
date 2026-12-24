@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#111827"/>
+  <path d="M96 112h96l64 88 64-88h96l-112 144 112 144h-96l-64-88-64 88H96l112-144L96 112z" fill="#f59e0b"/>
+  <text x="256" y="455" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">XGBoost</text>
+</svg>

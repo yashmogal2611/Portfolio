@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0e1117"/>
+  <path d="M98 144h316L318 256l96 112H98l96-112-96-112z" fill="#ff4b4b"/>
+  <path d="M184 144h230L318 256l96 112H184l96-112-96-112z" fill="#fff" opacity=".92"/>
+  <text x="256" y="468" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="52" font-weight="700">STREAMLIT</text>
+</svg>

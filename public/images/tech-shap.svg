@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#7c3aed"/>
+  <path d="M256 68 444 176 256 284 68 176 256 68z" fill="#fff" opacity=".95"/>
+  <path d="M68 176v164l188 108 188-108V176L256 284 68 176z" fill="#ddd6fe"/>
+  <path d="M256 284v164" stroke="#7c3aed" stroke-width="32"/>
+  <text x="256" y="474" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="700">SHAP</text>
+</svg>
