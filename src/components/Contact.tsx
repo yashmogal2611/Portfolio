@@ -14,12 +14,6 @@ const Contact = () => {
                 yashmogal2611@gmail.com
               </a>
             </p>
-            <h4>Phone</h4>
-            <p>
-              <a href="tel:+918788667606" data-cursor="disable">
-                +91 87886 67606
-              </a>
-            </p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
