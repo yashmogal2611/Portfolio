@@ -10,28 +10,51 @@ const Loading = ({ percent }: { percent: number }) => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [clicked, setClicked] = useState(false);
 
-  if (percent >= 100) {
-    setTimeout(() => {
-      setLoaded(true);
-      setTimeout(() => {
-        setIsLoaded(true);
-      }, 1000);
-    }, 600);
-  }
+  useEffect(() => {
+    if (percent < 100) return;
+
+    const loadedTimeout = setTimeout(() => setLoaded(true), 600);
+    const completeTimeout = setTimeout(() => setIsLoaded(true), 1600);
+
+    return () => {
+      clearTimeout(loadedTimeout);
+      clearTimeout(completeTimeout);
+    };
+  }, [percent]);
 
   useEffect(() => {
+    if (!isLoaded) return;
+
+    let cancelled = false;
+    setClicked(true);
     import("./utils/initialFX").then((module) => {
-      if (isLoaded) {
-        setClicked(true);
+      if (cancelled) return;
+      setTimeout(() => {
+        module.initialFX();
+        setIsLoading(false);
+      }, 900);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isLoaded, setIsLoading]);
+
+  useEffect(() => {
+    if (isLoaded) return;
+
+    const timeout = setTimeout(() => {
+      setClicked(true);
+      import("./utils/initialFX").then((module) => {
         setTimeout(() => {
-          if (module.initialFX) {
-            module.initialFX();
-          }
+          module.initialFX();
           setIsLoading(false);
         }, 900);
-      }
-    });
-  }, [isLoaded]);
+      });
+    }, 15000);
+
+    return () => clearTimeout(timeout);
+  }, [isLoaded, setIsLoading]);
 
   function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
     const { currentTarget: target } = e;

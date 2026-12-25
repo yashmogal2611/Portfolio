@@ -356,3 +356,33 @@ h2.landing-info-h2 {
     font-size: 75px;
   }
 }
+
+@media screen and (max-width: 1024px) and (orientation: landscape) {
+  .landing-intro {
+    top: 14%;
+  }
+  .landing-intro h2 {
+    font-size: 16px;
+  }
+  .landing-intro h1 {
+    font-size: 24px;
+    line-height: 24px;
+  }
+  .landing-info {
+    bottom: 15px;
+  }
+  .landing-info h3 {
+    font-size: 16px;
+  }
+  .landing-info h2 {
+    font-size: 28px;
+    line-height: 28px;
+  }
+  h2.landing-info-h2 {
+    font-size: 30px;
+  }
+  .character-model {
+    height: 70vh;
+    bottom: 20px;
+  }
+}
